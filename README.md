@@ -1,28 +1,43 @@
 # Hi, I'm Meet Chavda 👋
 
-**Web Developer · Final-year IT student · Rajkot, India**
+**Web Developer · I build websites with AI — vibe coding · Final-year IT student · Rajkot, India**
 
-I turn ideas into fast, sharp interfaces. I build responsive web applications with modern frontend tools and solid backend fundamentals — and I understand every line that ships.
+I turn ideas into fast, sharp websites — using modern AI-assisted workflows (vibe coding) to ship real-world sites fast.
 
-🌐 **Portfolio:** [meetchavda.wasmer.app](https://meetchavda.wasmer.app)
-📸 **Instagram:** [@meet_9426](https://www.instagram.com/meet_9426)
-💼 **Status:** Available for work
+[![Portfolio](https://img.shields.io/badge/Portfolio-meetchavda.wasmer.app-black?style=flat-square)](https://meetchavda.wasmer.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/meetchavda9)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/____.meet._.patel.____/)
+
+**[Portfolio](https://meetchavda.wasmer.app)** · **[LinkedIn](https://www.linkedin.com/in/meetchavda9)** · **[Instagram](https://www.instagram.com/____.meet._.patel.____/)**
 
 ---
 
-## Tech Stack
+## About
 
-**Frontend**
-HTML5 · CSS3 · Tailwind CSS · JavaScript (ES6+) · React · Next.js
+I'm a final-year IT student at Sarvodaya College, Rajkot. I build responsive, real-world websites using modern AI-assisted workflows — vibe coding — combining HTML, CSS, JavaScript and React with AI tools to ship fast.
 
-**Backend**
-PHP · MySQL · REST APIs
+I'm learning the fundamentals deeper every day — JavaScript, React and how the web really works.
+
+- 🔭 Currently building: **Advista** — a billboard booking platform for Rajkot
+- 🌱 Currently learning: JavaScript and React fundamentals, deeper every day
+- 💬 Ask me about: building websites with AI tools and shipping student projects
+- ⚡ Fun fact: my portfolio boots like a terminal — try `help` on it
+
+---
+
+## Tools & tech I build with
+
+**Building with**
+HTML5 · CSS3 · JavaScript · React · AI tools
+
+**Also used in my projects**
+Tailwind CSS · Next.js · PHP · MySQL · REST APIs
 
 **Tools**
 Git & GitHub · VS Code · Figma
 
 **Currently learning**
-TypeScript · Node.js · GSAP & WebGL
+JavaScript fundamentals · React · TypeScript · Node.js · GSAP & WebGL
 
 ---
 
@@ -37,20 +52,22 @@ Terminal-native developer portfolio with an interactive shell, GSAP choreography
 `React` `Next.js` `TypeScript`
 → [Live site](https://meetchavda.wasmer.app)
 
-### Premier Landing Page
-Fashion agency landing page with a bold editorial layout.
+### Premier — Landing Page
+Fashion agency landing page with a bold editorial layout and video hero.
 `HTML5` `CSS3`
-→ [Repository](https://github.com/meetchavda9/premier-landing-page)
+→ [View repo](https://github.com/meetchavda9/premier-landing-page)
 
 ---
 
-## About
+## GitHub Stats
 
-- 🎓 Final-year IT student at Sarvodaya College, Rajkot
-- 🛠️ Focused on full-stack web development, motion and interface craft
-- 🤖 Building faster with modern AI-assisted workflows, with strict attention to security
-- 📍 Rajkot, India (IST)
+![Meet's GitHub stats](https://github-readme-stats.vercel.app/api?username=meetchavda9&show_icons=true&theme=default&hide_border=true)
+
+---
 
 ## Connect
 
-The fastest way to reach me is through my [portfolio](https://meetchavda.wasmer.app) or on [Instagram](https://www.instagram.com/meet_9426).
+- Portfolio: https://meetchavda.wasmer.app
+- LinkedIn: https://www.linkedin.com/in/meetchavda9
+- Instagram: https://www.instagram.com/____.meet._.patel.____/
+- Email: meetchavada0824@gmail.com
